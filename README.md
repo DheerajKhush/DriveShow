@@ -4,6 +4,8 @@
 
 **Paste a shared Google Drive folder link and get a fast, clean slideshow, including camera RAW files.**
 
+**[Live demo → dheerajkhush.github.io/DriveShow](https://dheerajkhush.github.io/DriveShow/)** (try the built-in sample slideshow)
+
 ![React](https://img.shields.io/badge/React_19-6C5CE7?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6C5CE7?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6C5CE7?style=flat-square&logo=vite&logoColor=white)
@@ -81,9 +83,9 @@ VITE_GOOGLE_CLIENT_ID=your_web_oauth_client_id.apps.googleusercontent.com
 
 `.env*` files are git-ignored; only `.env.example` is tracked. Share your Drive folder as **Anyone with the link: Viewer**.
 
-### Deploy to Vercel
+### Deploy
 
-Import the repo, keep the Vite defaults (build `npm run build`, output `dist`), and add the two `VITE_` variables in Project Settings. Then add the Vercel domain to the API key referrers and OAuth origins.
+The live demo is deployed from `main` to GitHub Pages by `.github/workflows/deploy.yml` (Vite `base` is `/DriveShow/`). To browse your own folders on your fork, add `VITE_GOOGLE_DRIVE_API_KEY` (and optionally `VITE_GOOGLE_CLIENT_ID`) as repository secrets, then add your Pages domain to the API key referrers and OAuth origins. Vercel and Netlify work too: set `base` back to `/`.
 
 ## Scripts
 
