@@ -29,7 +29,10 @@ Google Drive is a poor photo viewer: slow thumbnails, no real slideshow, and no 
 - On-demand 100-item paging for large folders; settings persist locally.
 - Built-in sample slideshow that works without an API key.
 
-<!-- Screenshot: add docs/screenshot.png (600-800 px wide) and reference it here. -->
+<p align="center">
+  <img src="docs/landing.jpg" alt="DriveShow landing page" width="48%" />
+  <img src="docs/slideshow.jpg" alt="DriveShow slideshow view with the built-in sample photos" width="48%" />
+</p>
 
 ## Tech stack
 
@@ -100,7 +103,8 @@ Import the repo, keep the Vite defaults (build `npm run build`, output `dist`), 
 
 - [x] RAW decode in the browser
 - [x] Slideshow, zoom, swipe, shuffle, loop
-- [ ] Screenshots and demo GIF
+- [x] Screenshots
+- [ ] Demo GIF
 - [ ] Installable PWA
 - [ ] Optional EXIF overlay
 
