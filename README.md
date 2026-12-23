@@ -99,6 +99,7 @@ The live demo is deployed from `main` to GitHub Pages by `.github/workflows/depl
 ## Limitations
 
 - API keys can list public folders but cannot authorize every original download. RAW files returning 401/403 trigger the Google authorization prompt, and you need access to the source file.
+- The live demo's Google sign-in (needed only for RAW originals that the API key cannot download) runs in Google's OAuth **Testing** mode, so only approved test users can authorize. The built-in sample slideshow and listings of public folders work without signing in. To use RAW originals on your own deployment, create your own Google Cloud OAuth client.
 - Each view lists direct children of a folder; use tiles and breadcrumbs for nested folders.
 
 ## Roadmap
